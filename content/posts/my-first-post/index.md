@@ -6,7 +6,7 @@ title = 'Start of something new'
 
 ## Introduction
 
-Hey everyone, I recently quit my job to take a break and find something new. I am starting this blog to share my journey of the break as I tackle some side projects, be a full-time dad, and reflect on the current state of things in data engineering, civics, world politics and such.
+I am starting this blog to share my journey of the break as I tackle some side projects, be a full-time dad, and reflect on the current state of things in data engineering, civics, world politics and such.
 
 Last Thursday, I took it a pretty easy as my wife and I 
 - Voted in the Virginia elections to redistrict congressional map to counteract Republican enshittification of our electoral process
