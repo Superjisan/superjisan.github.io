@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jisan Zaman</title>
+  <style>
+    body {
+      max-width: 32rem;
+      margin: 12vh auto 2rem;
+      padding: 0 1.25rem;
+      font: 1.125rem/1.5 system-ui, sans-serif;
+    }
+    .profile-photo {
+      display: block;
+      width: 9rem;
+      height: auto;
+      max-width: 100%;
+      border-radius: 0.5rem;
+    }
+    .games {
+      display: grid;
+      gap: 0.75rem;
+      padding: 0;
+      list-style: none;
+    }
+    .games a {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      padding: 0.75rem 1rem;
+      border: 1px solid currentColor;
+      border-radius: 0.5rem;
+      text-decoration: none;
+    }
+    .games img {
+      flex-shrink: 0;
+    }
+    .game-title {
+      display: block;
+      font-weight: 600;
+      text-decoration: underline;
+    }
+    .game-description {
+      display: block;
+      color: CanvasText;
+      font-size: 0.95rem;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <img class="profile-photo" src="profile.jpg" width="459" height="816" alt="Portrait of Jisan Zaman">
+      <h1>Jisan Zaman</h1>
+      <p>I’m an engineer working in MLOps, data, and software. I’m also a nerd about history, civics, and politics.</p>
+      <p>
+        <a href="https://www.linkedin.com/in/jisan-zaman/">LinkedIn</a>
+        <span aria-hidden="true"> · </span>
+        <a href="https://github.com/Superjisan">GitHub</a>
+      </p>
+    </header>
+    <h2>Geography Games</h2>
+    <ul class="games">
+      <li>
+        <a href="https://jisanzaman.tech/country_flags/">
+          <img src="icons/country_flags.png" width="40" height="40" alt="">
+          <span>
+            <span class="game-title">Country Flags</span>
+            <span class="game-description">Name the country behind each flag. Play by continent or take on the whole world.</span>
+          </span>
+        </a>
+      </li>
+      <li>
+        <a href="https://jisanzaman.tech/us-states/">
+          <img src="icons/us-states.png" width="40" height="40" alt="">
+          <span>
+            <span class="game-title">US States</span>
+            <span class="game-description">See how many of the 50 U.S. states you can identify by their flags.</span>
+          </span>
+        </a>
+      </li>
+      <li>
+        <a href="https://jisanzaman.tech/capitals_game/">
+          <img src="icons/capitals_game.png" width="40" height="40" alt="">
+          <span>
+            <span class="game-title">Capitals Game</span>
+            <span class="game-description">Name each country’s capital with its flag and map outline as clues.</span>
+          </span>
+        </a>
+      </li>
+    </ul>
+  </main>
+</body>
+</html>
